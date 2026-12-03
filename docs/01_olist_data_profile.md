@@ -464,3 +464,18 @@ Provides English translations for the original Portuguese product category names
 
 \- Foreign key relationships must be checked before building analytical datasets.
 
+
+
+## Referential Integrity Results
+
+All tested foreign-key relationships returned zero missing target values.
+
+| Relationship | Missing Values |
+|---|---:|
+| orders.customer_id → customers.customer_id | 0 |
+| order_items.order_id → orders.order_id | 0 |
+| order_items.product_id → products.product_id | 0 |
+| order_items.seller_id → sellers.seller_id | 0 |
+| payments.order_id → orders.order_id | 0 |
+| reviews.order_id → orders.order_id | 0 |
+
